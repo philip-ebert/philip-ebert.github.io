@@ -90,7 +90,7 @@
 <section class="hero page-section"><div class="hero-layout"><div>
 <h1><a href="https://uni-salzburg.elsevierpure.com/en/persons/philip-ebert/" target="_blank">Philip A. Ebert</a></h1>
 <p class="hero-subtitle">Professor of Philosophy &middot; Paris Lodron University Salzburg</p>
-<p class="hero-bio">I&rsquo;m a philosopher pursuing theoretical, formal, and applied research, as well as an interdisciplinary researcher, collaborating with psychologists, economists, decision-analysts and geo-scientists, as well as practitioners such as natural hazard forecasters, medical professionals and management consultants. I have <a href="#" onclick="showPage('publications'); return false;">published widely</a> and see here for <a href="https://uni-salzburg.elsevierpure.com/en/persons/philip-ebert/" target="_blank">recent academic activities</a>.</p>
+<p class="hero-bio">I&rsquo;m an interdisciplinary researcher, collaborating with psychologists, economists, decision-analysts and geo-scientists, as well as practitioners such as natural hazard forecasters, medical professionals and management consultants. I have <a href="#" onclick="showPage('publications'); return false;">published widely</a> and see here for <a href="https://uni-salzburg.elsevierpure.com/en/persons/philip-ebert/" target="_blank">recent academic activities</a>.</p>
 <p class="research-label">Research</p>
 <ul class="research-areas">
 <li>Epistemology: risk and rationality</li>
@@ -105,7 +105,8 @@
 <img src="images/9780199645268-1.jpg" alt="Abstractionism">
 </div>
 </div>
-<div><img src="images/photo.jpg" alt="Philip A. Ebert" style="width:100%;border-radius:8px;box-shadow:0 1px 4px var(--shadow);margin-bottom:1.25rem;">
+<div><img src="images/photo.jpg" alt="Philip A. Ebert" style="display:block;width:100%;border-radius:8px;box-shadow:0 1px 4px var(--shadow);margin-bottom:0.3rem;">
+<p style="font-family:var(--sans);font-size:0.65rem;color:var(--text-secondary);text-align:right;margin-bottom:1.25rem;">&copy; Niko Havranek</p>
 <div class="contact-card"><h3>Contact</h3><p>Philip A. Ebert<br>Department of Philosophy<br>Paris Lodron University Salzburg<br>Franziskanergasse 1<br>5020 Salzburg, Austria</p><p><a href="mailto:philip.ebert@plus.ac.at">philip.ebert@plus.ac.at</a></p></div></div>
 </div></section>
 </div>
@@ -242,7 +243,7 @@
 </div>
 </div></div>
 </div>
-<footer class="footer"><div class="page-section"><p>&copy; 2025 Philip A. Ebert &middot; <a href="mailto:philip.ebert@plus.ac.at">Contact</a></p></div></footer>
+<footer class="footer"><div class="page-section"><p>&copy; 2026 Philip A. Ebert &middot; <a href="mailto:philip.ebert@plus.ac.at">Contact</a></p></div></footer>
 <script>
 function showPage(name){document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active')});document.getElementById('page-'+name).classList.add('active');document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.toggle('active',a.dataset.page===name)});document.querySelector('.nav-links').classList.remove('open');window.scrollTo(0,0);history.pushState(null,'',name==='home'?'/':'#'+name)}
 window.addEventListener('popstate',function(){var hash=window.location.hash.replace('#','');showPage(hash||'home')});
